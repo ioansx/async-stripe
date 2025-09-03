@@ -450,6 +450,7 @@ pub enum EventObject {
     Invoice(Invoice),
     #[serde(rename = "invoiceitem")]
     InvoiceItem(InvoiceItem),
+    InvoicePayment,
     #[serde(rename = "issuing.authorization")]
     IssuingAuthorization(IssuingAuthorization),
     #[serde(rename = "issuing.card")]
